@@ -1,29 +1,29 @@
 {
-  "project_info": {
-    "project_number": "1018733944637",
-    "project_id": "expoproject-6cab6",
-    "storage_bucket": "expoproject-6cab6.firebasestorage.app"
-  },
-  "client": [
-    {
-      "client_info": {
-        "mobilesdk_app_id": "1:1018733944637:android:683673aeddd37f741c2f54",
-        "android_client_info": {
-          "package_name": "com.ExpoProject"
-        }
-      },
-      "oauth_client": [],
-      "api_key": [
-        {
-          "current_key": "AIzaSyA2qIju8hhC0iFr8WinJj3rZqvzJEU4Weg"
-        }
-      ],
-      "services": {
-        "appinvite_service": {
-          "other_platform_oauth_client": []
-        }
-      }
-    }
-  ],
-  "configuration_version": "1"
+	"project_info": {
+		"project_number": "1018733944637",
+		"project_id": "expoproject-6cab6",
+		"storage_bucket": "expoproject-6cab6.firebasestorage.app"
+	},
+	"client": [
+		{
+			"client_info": {
+				"mobilesdk_app_id": "1:1018733944637:android:683673aeddd37f741c2f54",
+				"android_client_info": {
+					"package_name": "com.ExpoProject"
+				}
+			},
+			"oauth_client": [],
+			"api_key": [
+				{
+					"current_key": "AIzaSyA2qIju8hhC0iFr8WinJj3rZqvzJEU4Weg"
+				}
+			],
+			"services": {
+				"appinvite_service": {
+					"other_platform_oauth_client": []
+				}
+			}
+		}
+	],
+	"configuration_version": "1"
 }
